@@ -1,19 +1,32 @@
-# Sanzida Islam – Portfolio
+# Sanzida Islam — Portfolio
 
-Static site (HTML/CSS/JS), ready for GitHub Pages.
+A responsive personal portfolio built with plain HTML, CSS, and JavaScript. It presents Sanzida's background, projects, experience, research, skills, achievements, and contact links.
 
-## Deploy
-1. Create a repo (e.g. `sanzida404.github.io` for the root URL, or any name).
-2. Upload everything in this folder to the repo root (index.html must be at the root).
-3. Settings → Pages → Source: "Deploy from a branch" → `main` / `(root)` → Save.
+## Highlights
 
-## Update content
-Edit only `js/data.js` (news, projects, experience, research, skills, achievements, contact).
-Add a news item at the TOP of the `news` array; the News panel scrolls automatically.
+- Mobile-friendly layout for Android phones and larger screens
+- Light and dark themes
+- Project cards with live demos, GitHub repositories, and image/video galleries
+- Scrollable news feed, shown newest first
+- Experience, research, and achievement sections with event photos and certificates
+- No build step or package installation required
 
-## Photos
-- Profile photo: `assets/img/profile.jpg` (used in the navbar and hero; "SI" shows if missing)
-- Section images: paths are listed in `js/data.js` (e.g. `assets/img/projects/aipfa-1.jpg`). Missing images show colored placeholders.
-- Project Live Demo links currently `#`: replace with real URLs.
-- Research item 3 (gallstone) is hidden: set `show:true` to display it.
-- Colors: change the variables at the top of `css/style.css`.
+## Run locally
+
+Open `index.html` in a browser, or serve this folder with any static web server.
+
+## Update portfolio content
+
+- Edit `js/data.js` to update the profile summary, news, projects, experience, research, skills, achievements, and contact details.
+- Keep news entries in chronological order and append new updates to the end; the page displays the newest entry first.
+- Put images and videos under `assets/img/`, then add their relative paths to the matching item in `js/data.js`.
+- Set `animate:false` on a single-image experience or achievement item to keep its card static.
+- Edit `css/style.css` to adjust colors, layout, and responsive styling.
+
+## Deploy on GitHub Pages
+
+This is a static site and does not need a build command. Upload the contents of this folder to the root of the `main` branch. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
+
+For the `sanzida404/Portfolio` repository, the expected Pages URL is:
+
+`https://sanzida404.github.io/Portfolio/`
