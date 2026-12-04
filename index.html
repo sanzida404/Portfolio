@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanzida Islam | Portfolio</title>
+<meta name="description" content="Sanzida Islam – CSE undergraduate, full-stack developer, AI/ML researcher.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#about"><span class="dp"><img src="assets/img/profile.jpg" alt="" onerror="this.remove()"></span><b>SI</b></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <nav id="links"></nav>
+</header>
+
+<section id="about" class="hero">
+  <div class="hero-text">
+    <p class="hi">Hello, I'm</p>
+    <h1>Sanzida Islam</h1>
+    <div class="chips" id="keypoints"></div>
+    <p class="objective"><span id="typed"></span></p>
+    <div class="btns">
+      <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;to=sanzidashormi30@gmail.com"><span class="icon" data-icon="mail"></span>Email</a>
+      <a class="btn ghost" href="https://github.com/sanzida404" target="_blank" rel="noopener"><span class="icon" data-icon="github"></span>GitHub</a>
+      <a class="btn solid" id="cvbtn" href="assets/Sanzida_Islam_CV.pdf" target="_blank" rel="noopener"><span class="icon" data-icon="view"></span>MY CV</a>
+    </div>
+    <ul class="info">
+      <li><span class="icon" data-icon="globe"></span><b>Open to</b><span>Remote work</span></li>
+      <li><span class="icon" data-icon="pin"></span><b>Location</b><span>Dhaka, Bangladesh</span></li>
+    </ul>
+  </div>
+  <div class="hero-photo">
+    <div class="photo-frame"></div>
+    <span class="tag t1">{ }</span><span class="tag t2">AI</span><span class="tag t3">UI/UX</span><span class="tag t4">&lt;/&gt;</span>
+    <div class="photo"><img src="assets/img/profile.jpg" alt="Sanzida Islam" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'SI'}))"></div>
+    <div class="education" id="education"></div>
+  </div>
+</section>
+
+<section id="news"><h2 data-icon="news">News</h2>
+  <div class="split">
+    <div class="side"><h3>Updates</h3><p>A running log of what I'm up to: hackathon wins, paper submissions, new projects, thesis progress and new roles. Scroll the panel to see everything, newest first.</p></div>
+    <div class="scrollbox" id="newslist"></div>
+  </div>
+</section>
+<section id="projects"><h2>Projects</h2><div class="grid" id="projectlist"></div></section>
+<section id="experience"><h2>Experience</h2><div class="grid" id="explist"></div></section>
+<section id="research"><h2>Research</h2><div class="grid" id="reslist"></div></section>
+<section id="skills"><h2>Skills</h2><div class="grid skills" id="skilllist"></div></section>
+<section id="achievements"><h2>Achievements</h2><div class="grid" id="achlist"></div></section>
+<section id="contact"><h2>Contact</h2><div class="grid contact" id="contactlist"></div></section>
+<footer>© <span id="yr"></span> Sanzida Islam</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
